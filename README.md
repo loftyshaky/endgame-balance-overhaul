@@ -1,4 +1,4 @@
-<h1>Endgame Balance Overhaul – Break the Repetition Loop (NFS Heat Mod)</h1>
+<h1>Equal Day Payouts, Night Credits, 400+ AI  – Break the Repetition Loop (NFS Heat Mod)</h1>
 Tired of grinding the same few events after finishing NFS Heat? This mod rebalances the endgame so every race feels rewarding and competitive again.<br><br>
 
 Maximum challenge, always – All opponent AI now runs at top-tier performance (400+), just like High Heat Trials. No more easy wins.
@@ -41,11 +41,23 @@ Risk now truly matches reward.
 • Night REP rewards remain unchanged.<br>
 • Vanilla's credit-to-track-length scaling is retained (with poor payouts equalized).
 
+<h2>📦 What's Included in the ZIP</h2>
+
+The download contains two versions of the mod, each available in both ready-to-play and editable formats:
+
+<h3>🎮 Ready-to-Play Files (.fbmod)</h3>
+Drag and drop these directly into Frosty Mod Manager:<br>
+• "Equal Day Payouts, Night Credits, 400+ AI (400+ AI).fbmod" – Full version: All economy changes + 400+ AI opponents in every race.<br>
+• "Equal Day Payouts, Night Credits, 400+ AI (vanilla AI)" – Economy-only version: All credit and payout changes without the 400+ AI (keeps original opponent difficulty).
+
+<h3>🛠️ Editable Project Files (.fbproject)</h3>
+For modders or advanced users who want to customize the mod in Frosty Editor.
+
 <h2>📥 Installation Guide</h2>
 • Download Frosty Mod Manager: https://frostymodmanager.net<br>
 • Add NFS Heat to Frosty Mod Manager (locate your "Heat" folder).<br>
 • Enter encryption key: 0B0E04030409080C010708010E0B0B02<br>
-• Download the "Endgame Balance Overhaul.fbmod" mod file, then drag and drop it into Frosty Mod Manager and click "Launch" to play.
+• Download the "Equal Day Payouts, Night Credits, 400+ AI (400+ AI).fbmod" or "Equal Day Payouts, Night Credits, 400+ AI (vanilla AI).fbmod" mod file, then drag and drop it into Frosty Mod Manager and click "Launch" to play.
 
 <h2>❓ Why This Mod Matters</h2>
 • This isn't just a difficulty tweak—it fixes Heat's broken endgame.<br>
