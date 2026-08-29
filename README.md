@@ -1,10 +1,16 @@
-<h1>Endgame Balance Overhaul - NFS Heat Mod</h1>
-🔥 All opponent racers set to max difficulty (400+ level, like in High Heat Trials).<br><br>
-💰 Every race pays top credits matching the best day events (e.g. Sonic), scaled to track length.<br><br>
-🌙 Night races NOW award credits, identical to day events.<br><br>
-⬆️ High Heat credit multipliers increased:<br>
-• Heat 3: 1.05x → 1.15x<br>
-• Heat 5: 1.15x → 1.40x
+<h1>Endgame Balance Overhaul – Break the Repetition Loop (NFS Heat Mod)</h1>
+Tired of grinding the same few events after finishing NFS Heat? This mod rebalances the endgame so every race feels rewarding and competitive again.<br><br>
+
+Maximum challenge, always – All opponent AI now runs at top-tier performance (400+), just like High Heat Trials. No more easy wins.
+
+Race payout = track length × top-tier reward – Every event now pays out like the best day races (e.g., Sonic), scaled fairly by distance.
+
+Night racing finally pays off – Night events now award credits equal to their day counterparts, making every session profitable.
+
+High Heat multipliers cranked up –<br>
+• Heat 3: 1.05× → 1.15×<br>
+• Heat 5: 1.15× → 1.40×<br>
+Risk now truly matches reward.
 
 <h2>🚨 Vanilla Problems Solved</h2>
 <h3>🔥 Weak Endgame Experience</h3>
@@ -42,7 +48,7 @@
 • Download the "Endgame Balance Overhaul.fbmod" mod file, then drag and drop it into Frosty Mod Manager and click "Launch" to play.
 
 <h2>❓ Why This Mod Matters</h2>
-• This isn't just a difficulty tweak—it fixes Heat's broken endgame:.<br>
+• This isn't just a difficulty tweak—it fixes Heat's broken endgame.<br>
 • Night races matter again post-REP 50.<br>
 • Every event becomes worthwhile.<br>
 • AI finally challenges maxed cars.<br>
